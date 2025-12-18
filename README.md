@@ -4,6 +4,8 @@
 
 ![Club Pengu](whitepaper/public/icon.jpg)
 
+testing pollomuslo changes
+
 **The First Trencher Social Platform on Solana**
 
 *Reviving Club Penguin culture with Web3-native wagering, tradeable cosmetics, and virtual property rentals.*
